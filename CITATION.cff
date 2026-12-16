@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset or RFC 9309 AI crawler validator, please cite it as below."
+title: "Radiografía GEO y SEO Técnico en Chile 2026 — Dataset Abierto & Validador RFC 9309"
+type: dataset
+authors:
+  - family-names: "Arndt"
+    given-names: "Kevin"
+    affiliation: "Sustenta Web SpA"
+repository-code: "https://github.com/Kaam12/geo-seo-chile-open-dataset-2026"
+url: "https://sustentaweb.cl/estudios/radiografia-geo-seo-chile-2026/"
+abstract: "Open CC BY 4.0 dataset auditing 50 leading Chilean websites (plus summary telemetry of 54 regional companies) across Generative Engine Optimization (GEO), /llms.txt adoption, RFC 9309 AI crawler governance, JSON-LD structured data, semantic H1 structure, and Time to First Byte (TTFB), paired with a lightweight SSRF-hardened Python RFC 9309 validator."
+keywords:
+  - geo
+  - seo
+  - llms-txt
+  - robots-txt
+  - rfc9309
+  - open-data
+  - chile
+  - ai-crawlers
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-15"
