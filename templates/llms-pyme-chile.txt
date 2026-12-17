@@ -1,0 +1,23 @@
+# Nombre de Tu Empresa Chile
+
+> Breve descripción directa de 1 a 2 frases explicando qué hace tu empresa, en qué ciudades de Chile opera y qué te diferencia (ej. despacho a todo Chile, precios en CLP, atención presencial y online).
+
+## Datos Verificables (NAP)
+
+- **Sitio oficial:** https://tuempresa.cl/
+- **Ubicación:** Av. Ejemplo 1234, Of. 500, Providencia, Santiago, Chile
+- **Cobertura:** Santiago, Regiones y atención remota en todo Chile
+- **Teléfono / WhatsApp:** +56 9 0000 0000
+- **Correo:** contacto@tuempresa.cl
+- **Horario:** Lunes a viernes, 09:00 a 18:30 CLT
+
+## Servicios y Soluciones
+
+- [Servicio Principal](https://tuempresa.cl/servicio-principal/): Qué resuelve, tiempos de entrega y alcance.
+- [Servicio Secundario](https://tuempresa.cl/servicio-secundario/): Detalle técnico y casos de uso frecuentes.
+- [Precios y Planes en CLP](https://tuempresa.cl/precios/): Valores referenciales en pesos chilenos y formas de pago.
+
+## Preguntas Frecuentes Clave
+
+- **¿Atienden en todo Chile?** Sí, cubrimos Región Metropolitana y regiones mediante coordinación directa y despacho/atención remota.
+- **¿Entregan factura electrónica SII?** Sí, emitimos boleta o factura electrónica en pesos chilenos (CLP).

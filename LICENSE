@@ -2,16 +2,37 @@ Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 Copyright (c) 2026 Sustenta Web SpA (https://sustentaweb.cl/)
 
-This dataset, documentation, and companion validation utility are licensed
-under the Creative Commons Attribution 4.0 International Public License.
+This repository's original compilations, derived telemetry schemas, summary
+benchmarks, documentation, templates, and Python verification scripts are
+licensed under the Creative Commons Attribution 4.0 International Public
+License (CC BY 4.0).
 
 You are free to:
-- Share — copy and redistribute the material in any medium or format for any purpose, even commercially.
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+- Share — copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
 
 Under the following terms:
-- Attribution — You must give appropriate credit to Sustenta Web SpA (https://sustentaweb.cl/estudios/radiografia-geo-seo-chile-2026/), provide a link to the license, and indicate if changes were made.
-- No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+- Attribution — You must give appropriate credit to Sustenta Web SpA
+  (https://sustentaweb.cl/datasets/index.json and
+  https://github.com/Kaam12/geo-seo-chile-open-dataset-2026), provide a link to
+  the license, and indicate if changes were made.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+Scope Clarification (Public-Observation Datasets vs. Anonymized Derivative):
+- Third-party company names, domain names, trademarks, and public endpoint
+  URLs recorded in the raw empirical observation files
+  (`datasets/radiografia-geo-seo-chile-2026.csv` and
+  `datasets/radiografia-digital-sur-de-chile-2026.csv`) remain factual
+  point-in-time public-web observations and belong to their respective
+  trademark and domain owners. Inclusion in the benchmark does not imply
+  endorsement or transfer of third-party brand rights.
+- For privacy-minimized redistribution without identifiable company names,
+  domains, or URLs, use the strictly de-identified derivative file:
+  `datasets/geo_chile_2026_anonymized.csv`.
 
 Full canonical license text:
 https://creativecommons.org/licenses/by/4.0/legalcode

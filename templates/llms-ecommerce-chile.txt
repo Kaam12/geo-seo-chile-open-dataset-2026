@@ -1,0 +1,16 @@
+# Nombre Tienda Online Chile
+
+> Tienda e-commerce chilena especializada en [Categoría Principal], con compra online vía Webpay Plus / Mercado Pago, despacho a todo Chile y retiro en tienda.
+
+## Datos de la Tienda
+
+- **Catálogo oficial:** https://tutienda.cl/
+- **Regiones de despacho:** Todo Chile (RM y regiones vía courier)
+- **Medios de pago:** Transbank Webpay, tarjetas de débito/crédito, transferencia y cuotas sin interés
+- **Atención al cliente:** contacto@tutienda.cl
+
+## Categorías Principales
+
+- [Categoría Destacada 1](https://tutienda.cl/categoria-1/): Descripción breve de productos, marcas y garantías.
+- [Categoría Destacada 2](https://tutienda.cl/categoria-2/): Opciones más vendidas y rangos de precios en CLP.
+- [Despachos y Cambios](https://tutienda.cl/despachos/): Plazos estimados de entrega, seguimiento de pedido y garantía legal en Chile.

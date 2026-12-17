@@ -1,23 +1,36 @@
 cff-version: 1.2.0
-message: "If you use this dataset or RFC 9309 AI crawler validator, please cite it as below."
-title: "Radiografía GEO y SEO Técnico en Chile 2026 — Dataset Abierto & Validador RFC 9309"
+message: "If you use these Chilean GEO/SEO empirical datasets, templates, or RFC 9309 verification scripts, please cite them as below."
+title: "Radiografía GEO, SEO Técnico y Visibilidad de Bots IA en Chile 2026 — Open Dataset (104 Observaciones / 100 Dominios Únicos) & Validador RFC 9309"
 type: dataset
 authors:
   - family-names: "Arndt"
     given-names: "Kevin"
-    affiliation: "Sustenta Web SpA"
+    affiliation: "Sustenta Web SpA (Temuco y Santiago, Chile)"
+    email: "contacto@sustentaweb.cl"
 repository-code: "https://github.com/Kaam12/geo-seo-chile-open-dataset-2026"
-url: "https://sustentaweb.cl/estudios/radiografia-geo-seo-chile-2026/"
-abstract: "Open CC BY 4.0 dataset auditing 50 leading Chilean websites (plus summary telemetry of 54 regional companies) across Generative Engine Optimization (GEO), /llms.txt adoption, RFC 9309 AI crawler governance, JSON-LD structured data, semantic H1 structure, and Time to First Byte (TTFB), paired with a lightweight SSRF-hardened Python RFC 9309 validator."
+url: "https://sustentaweb.cl/datasets/index.json"
+abstract: "Open CC BY 4.0 empirical dataset package consolidating two independent live HTTP audits conducted in November 2026 in Chile (104 observations across 100 unique domains: 50 national e-commerce and private healthcare portals audited 2026-11-21, and 54 active Southern Chile regional businesses audited 2026-11-29, with 4 shared healthcare domains tracked separately per cohort). Includes original public-observation CSVs, a strictly anonymized derivative CSV, reproducible stdlib verification scripts, and an SSRF-hardened RFC 9309 AI crawler validator."
 keywords:
   - geo
+  - generative-engine-optimization
   - seo
   - llms-txt
   - robots-txt
   - rfc9309
+  - core-web-vitals
+  - ttfb
   - open-data
   - chile
-  - ai-crawlers
 license: CC-BY-4.0
-version: "1.0.0"
-date-released: "2026-12-15"
+version: "2026.12.2"
+date-released: "2026-12-16"
+references:
+  - type: website
+    title: "Radiografía GEO & SEO Técnico en Chile 2026: E-commerce vs. Clínicas Privadas (n=50)"
+    url: "https://sustentaweb.cl/estudios/radiografia-geo-seo-chile-2026/"
+  - type: website
+    title: "Estudio Digital del Sur de Chile 2026: Radiografía Técnica, SEO y Visibilidad IA (n=54)"
+    url: "https://sustentaweb.cl/estudios/radiografia-digital-sur-de-chile-2026/"
+  - type: software
+    title: "GEO & llms.txt Templates Kit para Empresas en Chile (Companion Templates)"
+    url: "https://github.com/kaam321-lang/geo-llms-txt-kit-chile"

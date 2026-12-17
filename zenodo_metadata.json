@@ -1,0 +1,58 @@
+{
+  "title": "Radiografía GEO, SEO Técnico y Visibilidad de Bots IA en Chile 2026 (2 Estudios: 104 Observaciones / 100 Dominios Únicos)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-16",
+  "description": "Conjunto de datos empíricos abiertos que consolida 2 estudios independientes realizados por Sustenta Web SpA en noviembre de 2026 (104 observaciones sobre 100 dominios únicos, con 4 entidades presentes en ambas muestras cuyas tasas se reportan por separado): (1) Radiografía GEO & SEO Técnico en Chile 2026 (n=50 grandes marcas auditadas el 2026-11-21: score promedio 73,8/100, 25/50 [50,0%] /llms.txt válido, 35/50 [70,0%] JSON-LD, 8/50 [16,0%] bloqueo GPTBot vs. 1/50 [2,0%] OAI-SearchBot y 24/50 [48,0%] H1 único); y (2) Estudio Digital del Sur de Chile 2026 (n=54 empresas activas auditadas el 2026-11-29: 13/54 [24,1%] /llms.txt válido, 31/54 [57,4%] WordPress, 17/54 [31,5%] Elementor, 18/54 [33,3%] sin JSON-LD y TTFB mediano de 942,5 ms [548 ms Valdivia a 2.125 ms Puerto Montt / Los Lagos]). Incluye CSVs originales de observación pública, un derivado estrictamente anonimizado (geo_chile_2026_anonymized.csv sin nombres comerciales, dominios ni URLs), script reproducible stdlib (recompute_metrics.py) y verificador RFC 9309 sin dependencias externas (check_geo_bots.py).",
+  "creators": [
+    {
+      "name": "Arndt, Kevin",
+      "affiliation": "Sustenta Web SpA (Temuco y Santiago, Chile)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": [
+    "GEO",
+    "Generative Engine Optimization",
+    "SEO Técnico",
+    "llms.txt",
+    "AI Crawlers",
+    "robots.txt",
+    "RFC 9309",
+    "Core Web Vitals",
+    "TTFB",
+    "Schema.org",
+    "Chile",
+    "MCP"
+  ],
+  "version": "2026.12.2",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Kaam12/geo-seo-chile-open-dataset-2026",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sustentaweb.cl/datasets/index.json",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sustentaweb.cl/estudios/radiografia-geo-seo-chile-2026/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sustentaweb.cl/estudios/radiografia-digital-sur-de-chile-2026/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/kaam321-lang/geo-llms-txt-kit-chile",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Licencia CC BY 4.0 sobre compilación, esquema, documentación, plantillas y scripts de Sustenta Web SpA; nombres de empresas, dominios y URLs de terceros en los CSV originales corresponden a observaciones públicas puntuales. Versión anonimizada disponible en datasets/geo_chile_2026_anonymized.csv. Contacto: contacto@sustentaweb.cl."
+}

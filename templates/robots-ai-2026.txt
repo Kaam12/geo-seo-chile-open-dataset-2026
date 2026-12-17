@@ -1,0 +1,31 @@
+# robots.txt optimizado para SEO Tradicional + Buscadores de IA (GEO 2026)
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Disallow: /carrito/
+Disallow: /checkout/
+
+# Permitir búsqueda en tiempo real en ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+# Permitir citas e indexación en Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Permitir citas en Claude (Anthropic)
+User-agent: ClaudeBot
+Allow: /
+
+# Entrenamiento general de modelos (ajusta a Disallow: / si prefieres solo búsqueda en vivo)
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Dataset público masivo (opcional bloquear para reducir carga de rastreo)
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://tuempresa.cl/sitemap.xml

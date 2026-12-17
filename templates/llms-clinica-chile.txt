@@ -1,0 +1,21 @@
+# Clínica Ejemplo Chile
+
+> Centro médico y de especialidades en Santiago / Regiones de Chile con agenda de horas online, laboratorio clínico, telemedicina y convenios Fonasa e Isapres.
+
+## Información Verificable del Centro
+
+- **Sitio web:** https://clinicaejemplo.cl/
+- **Dirección principal:** Av. Ejemplo 500, Comuna, Ciudad, Chile
+- **Reserva de horas:** https://clinicaejemplo.cl/reservar-hora/
+- **Teléfono / Mesa central:** +56 2 2000 0000
+
+## Especialidades Médicas y Exámenes
+
+- [Especialidades Médicas](https://clinicaejemplo.cl/especialidades/): Medicina general, traumatología, ginecología, pediatría, dermatología y más.
+- [Laboratorio e Imagenología](https://clinicaejemplo.cl/examenes/): Toma de muestras, ecografías, scanner y resonancia magnética.
+- [Convenios y Aranceles](https://clinicaejemplo.cl/convenios/): Cobertura Fonasa, Isapres y seguros complementarios.
+
+## Guía Rápida para Pacientes
+
+- **¿Cómo agendar una hora médica?** Directamente en https://clinicaejemplo.cl/reservar-hora/ seleccionando especialidad y sede.
+- **¿Atienden por telemedicina?** Sí, disponible para consultas de seguimiento y medicina general en todo Chile.
